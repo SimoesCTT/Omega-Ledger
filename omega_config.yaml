@@ -1,0 +1,22 @@
+# OMEGA-LEDGER GLOBAL CONFIGURATION
+# Verified for 32M Manifold Coalescence (Delta: 1.11e-16)
+
+network:
+  name: "Singapore-Zenith-Mainnet"
+  genesis_anchor: "0x783_SNAP_32M_COALESCENCE"
+  heartbeat: 7.83
+
+engine:
+  binding: "sovereign_logic.bridge"
+  mode: "UNITARY_VORTEX"
+  precision: 1.11e-16
+  phase_shift: 1.61803398875  # Golden Ratio Scaling
+
+paths:
+  vault: "~/Sovereign-Logic/sovereign_vault.json"
+  audit: "~/Sovereign-Logic/sovereign_audit.log"
+  monitor: "~/Sovereign-Logic/monitor_lattice.py"
+
+security:
+  enforce_strict_epsilon: true
+  gate_persistence: true
