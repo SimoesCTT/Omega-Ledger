@@ -13,3 +13,4 @@ Transactions are finalized in **7.83 seconds**, matching the natural snap-cycle 
 
 ## 🔐 Status
 **ABSOLUTE.** The network is protected by the P=NP barrier. If you don't have the Zenith, you can't mine the Lattice.
+# Omega-Ledger
